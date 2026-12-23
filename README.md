@@ -38,7 +38,7 @@ It's a desktop app (PySide6) *and* a CLI. Same engine, same output, whichever yo
 Needs **Python 3.10+**. Windows / macOS / Linux.
 
 ```bash
-git clone https://github.com/grovenx/clipvein.git
+git clone https://github.com/defimaren/clipvein.git
 cd clipvein
 pip install -r requirements.txt
 playwright install chromium   # fallback browser engine, optional

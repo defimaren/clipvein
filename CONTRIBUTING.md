@@ -6,7 +6,7 @@ purpose — contributions that keep it that way are the most welcome.
 ## Setup
 
 ```bash
-git clone https://github.com/grovenx/clipvein.git
+git clone https://github.com/defimaren/clipvein.git
 cd clipvein
 pip install -e ".[dev]"
 playwright install chromium
